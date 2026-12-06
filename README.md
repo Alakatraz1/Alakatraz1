@@ -1,15 +1,31 @@
-# 💫 About Me:
-I'm a full stack developer who enjoys building cool stuff on the web. I’ve worked with things like Node.js, React, Express, PHP, and databases like PostgreSQL and MySQL. I love the mix of front-end and back-end work – it's satisfying seeing a project come together from both sides.<br><br>Most of my experience comes from personal projects, freelance work, and just constantly messing around with new ideas. I like learning by doing, and I’m always trying to pick up new tools or improve how I write code.<br><br>Right now I’m diving deeper into TypeScript and Next.js, and trying to get better at writing clean, scalable code. I also like contributing to open-source when I can and exploring how others solve problems.<br><br>
+### Sumit Kumar Dubey
 
+**C++20 & CUDA Systems Engineer · AI Inference · Linux & Full-Stack**  
+MCA Student in Bengaluru · Google Student Ambassador
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Alakatraz1&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![](https://nirzak-streak-stats.vercel.app/?user=Alakatraz1&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Alakatraz1&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I build bare-metal AI inference engines, low-level Linux tooling, and real-time web applications—focused on pushing constrained hardware past its limits.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Alakatraz1&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Featured Engineering
+
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **BetterDiffusion** | `C++20` `CUDA` `WMMA` | Standalone **33 MB** SDXL/SD1.5 engine (zero Python/PyTorch). Custom Tensor Core kernels, FlashAttention-2, deterministic `VramArena`. Runs 6.94 GB SDXL cleanly on a 4 GB RTX 3050 (**3.8× faster** than A1111, **4 MiB** idle VRAM). |
+| **BetterLlama** | `C++20` `CUDA SASS` `AVX2` | Bare-metal drop-in Ollama replacement with Zipfian GPU hot-expert MoE caching, in-process speculative decoding, and Linux HugePages. Pushed `Qwen3-Coder-30B-A3B` from 18.85 → **34.41 tok/s** on 4 GB VRAM. |
+| **PocketCam** | `C` `Java` `Python` `V4L2` | Persistent Linux `/dev/video` loopback bridge + Android app bypassing a 1080p firmware cap for zero-stall **4K Studio** capture with `h264_nvenc` mastering. |
+
+---
+
+### Core Stack
+
+- **Systems & GPU:** C++20, CUDA, C, Linux Internals (V4L2, mmap, HugePages), AVX2, Python
+- **Web & Backend:** TypeScript, Next.js, Node.js, Convex, PostgreSQL, SQLite, Vercel
+- **Tooling:** Git, CMake, FFmpeg (NVENC), Docker
+
+---
+
+### Connect
+
+- **LinkedIn:** [linkedin.com/in/sumit-kumar-dubey-555bb3200](https://www.linkedin.com/in/sumit-kumar-dubey-555bb3200/)
+- **Open to:** 6-month SDE / Systems / AI Infrastructure Internships (Jan–June 2027) & Full-Time roles in Bengaluru.
