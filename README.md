@@ -1,27 +1,22 @@
 
-<!-- ===================================================== -->
-<!--                 SUMIT | GITHUB PROFILE                 -->
-<!-- ===================================================== -->
+<!-- =====================================================
+     SUMIT | GITHUB PROFILE README
+     ===================================================== -->
 
 <div align="center">
 
-<!-- Animated Header -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:172554,100:312E81&height=200&section=header&text=SUMIT&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Beyond%20Abstractions&descAlignY=60&descSize=18&animation=fadeIn" width="100%" />
-
-<!-- Typing Animation -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:172554,100:312E81&height=200&section=header&text=SUMIT&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Beyond%20Abstractions&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Sumit profile banner"/>
 
 <a href="https://github.com/Alakatraz1">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Systems+Engineering+%7C+AI+Infrastructure;GPU+Computing+%26+CUDA;Quantum+Computing+Enthusiast;Building+High-Performance+Software" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Systems+Engineering+%7C+AI+Infrastructure;GPU+Computing+%26+CUDA;Quantum+Computing+Enthusiast;Building+High-Performance+Software" alt="Typing animation"/>
 </a>
 
 <br/>
 
-<!-- Profile Badges -->
+<img src="https://komarev.com/ghpvc/?username=Alakatraz1&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" alt="Profile views"/>
 
-<img src="https://komarev.com/ghpvc/?username=Alakatraz1&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS" />
 <a href="https://github.com/Alakatraz1?tab=followers">
-<img src="https://img.shields.io/github/followers/Alakatraz1?style=for-the-badge&color=7C3AED&labelColor=0B1020&logo=github" />
+<img src="https://img.shields.io/github/followers/Alakatraz1?style=for-the-badge&color=7C3AED&labelColor=0B1020&logo=github" alt="GitHub followers"/>
 </a>
 
 <br/><br/>
@@ -33,8 +28,6 @@
 </div>
 
 ---
-
-<!-- ABOUT ME -->
 
 ## `> whoami`
 
@@ -66,19 +59,17 @@ I enjoy working close to the hardware, experimenting with computational architec
 
 ---
 
-<!-- TECH STACK -->
-
 ## `> tech_stack`
 
 <div align="center">
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,c,python,java,kotlin,js,bash&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,c,python,java,kotlin,js,bash&theme=dark" alt="Programming languages"/>
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=linux,git,github,cmake,androidstudio,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,git,github,cmake,androidstudio,vscode&theme=dark" alt="Development tools"/>
 
 </div>
 
@@ -88,113 +79,139 @@ I enjoy working close to the hardware, experimenting with computational architec
 
 ---
 
-<!-- FEATURED PROJECTS -->
-
 ## `> featured_projects`
 
 <div align="center">
 
-<a href="https://github.com/Alakatraz1/Betterllama">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Alakatraz1&repo=Betterllama&theme=tokyonight&hide_border=true&bg_color=0B1020" />
-</a>
-
-<a href="https://github.com/Alakatraz1/BetterDiffusion">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Alakatraz1&repo=BetterDiffusion&theme=tokyonight&hide_border=true&bg_color=0B1020" />
-</a>
-
-<a href="https://github.com/Alakatraz1/MotoLink">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Alakatraz1&repo=MotoLink&theme=tokyonight&hide_border=true&bg_color=0B1020" />
-</a>
-
-<a href="https://github.com/Alakatraz1/PocketCam">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Alakatraz1&repo=PocketCam&theme=tokyonight&hide_border=true&bg_color=0B1020" />
-</a>
-
-<a href="https://github.com/Alakatraz1/QForge">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Alakatraz1&repo=QForge&theme=tokyonight&hide_border=true&bg_color=0B1020" />
-</a>
-
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🧠 BetterLlama
 
 High-performance local LLM inference engine.
 
-`C++20` `CUDA` `AVX2` `AI Infrastructure`
+**Technologies**
+
+`C++20` `CUDA` `AVX2`
+
+<a href="https://github.com/Alakatraz1/Betterllama">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore BetterLlama"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 🎨 BetterDiffusion
 
 GPU-accelerated image and video generation engine.
 
+**Technologies**
+
 `C++20` `CUDA` `Tensor Cores`
+
+<a href="https://github.com/Alakatraz1/BetterDiffusion">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore BetterDiffusion"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 ### 🏍️ MotoLink
 
 Offline motorcycle communication system with peer-to-peer connectivity.
 
+**Technologies**
+
 `Kotlin` `C++20` `Android` `Opus`
+
+<a href="https://github.com/Alakatraz1/MotoLink">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore MotoLink"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
 
 ### 📷 PocketCam
 
 Transform an Android smartphone into a Linux webcam.
 
+**Technologies**
+
 `C` `Java` `Python` `Linux` `V4L2`
+
+<a href="https://github.com/Alakatraz1/PocketCam">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Explore PocketCam"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
 
 ### ⚛️ QForge
 
-C++20 quantum statevector simulator with CPU and GPU backends.
+C++20 quantum statevector simulator with CPU and GPU backends, quantum algorithms and an interactive workbench.
+
+**Technologies**
 
 `C++20` `CUDA` `Quantum Computing` `OpenQASM`
 
----
+<a href="https://github.com/Alakatraz1/QForge">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore QForge"/>
+</a>
 
-<!-- GITHUB STATISTICS -->
+</td>
+</tr>
+</table>
+
+</div>
+
+---
 
 ## `> github_statistics`
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Alakatraz1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&include_all_commits=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Alakatraz1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&include_all_commits=true" alt="GitHub statistics"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alakatraz1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alakatraz1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020" alt="Most used programming languages"/>
 
-<br/>
+<br/><br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Alakatraz1&theme=tokyonight&hide_border=true&background=0B1020" />
+<img width="90%" src="https://streak-stats.demolab.com/?user=Alakatraz1&theme=tokyonight&hide_border=true&background=0B1020" alt="GitHub contribution streak"/>
 
 </div>
 
 ---
-
-<!-- CONTRIBUTION GRAPH -->
 
 ## `> contribution_activity`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Alakatraz1&bg_color=0B1020&color=58A6FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Alakatraz1&bg_color=0B1020&color=58A6FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
 
 </div>
 
 ---
-
-<!-- CONTRIBUTION SNAKE -->
 
 ## `> contribution_snake`
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alakatraz1/Alakatraz1/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alakatraz1/Alakatraz1/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Alakatraz1/Alakatraz1/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alakatraz1/Alakatraz1/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alakatraz1/Alakatraz1/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Alakatraz1/Alakatraz1/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 </picture>
 
 </div>
 
 ---
-
-<!-- EXPERIENCE -->
 
 ## `> experience`
 
@@ -206,18 +223,20 @@ Successfully completed the Quantum Computing Internship.
 
 Developed **QForge**, a C++20-based quantum statevector simulator featuring CPU/GPU simulation backends, quantum algorithms and an interactive quantum workbench.
 
+<a href="https://github.com/Alakatraz1/QForge">
+<img src="https://img.shields.io/badge/PROJECT-QForge-58A6FF?style=for-the-badge&logo=github" alt="QForge project"/>
+</a>
+
 </div>
 
 ---
-
-<!-- CONNECT -->
 
 ## `> connect`
 
 <div align="center">
 
 <a href="https://github.com/Alakatraz1">
-<img src="https://img.shields.io/badge/GitHub-Alakatraz1-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Alakatraz1-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
 
 <br/><br/>
@@ -230,6 +249,6 @@ Feel free to explore my repositories and connect.
 
 *Understand the machine. Build beyond abstractions.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:0B1020&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:0B1020&height=120&section=footer" width="100%" alt="Footer banner"/>
 
 </div>
